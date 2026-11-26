@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nest Haven</string>
+    <string name="app_tagline">Find Your Space. Feel at Home.</string>
+    <string name="sign_in_with_google">Continue with Google</string>
+</resources>
